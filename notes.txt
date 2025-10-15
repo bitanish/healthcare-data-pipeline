@@ -1,0 +1,15 @@
+aws cli commands
+
+aws configure - Here enter your access id and secret key.
+aws sts get-caller-identity - This will give the user id of the IAM user. I can go to IAM and also find out the policies attached to it.
+aws s3 mb s3://carelon-health-data --region ap-south-1 - mb means make bucket.
+aws s3 ls - Lists all the bucket.
+aws s3api put-object --bucket s3://carelon-health-data --key raw/
+aws s3api put-object --bucket s3://carelon-health-data --key raw/structured
+aws s3api put-object --bucket s3://carelon-health-data --key raw/unstructured
+aws s3 ls s3://carelon-health-data
+
+S3 - Simple Storage Service. It is an object storage service used to store and retrieve any type of data like images, files, logs, backup, dataset etc.
+When we need cheap, reliable, scalable storage to store unstructured or semi-structured data we use S3.
+Bucket and objects stored inside the bucket.
+

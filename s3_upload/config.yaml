@@ -1,0 +1,6 @@
+aws:
+    region: ap-south-1
+    bucket_name: carelon-health-data
+    raw_prefix: raw/
+    structured_path: raw/structured/
+    unstructured_path: raw/unstructured/
